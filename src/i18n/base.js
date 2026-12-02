@@ -4,6 +4,8 @@
 // 首页文字和 views/Home.astro 的 EN 一样，只是链接写成 [字](键)，链到英文页的地方注明 English。
 export default {
   ui: {
+    // 学习进度：侧栏的「做完了」、首页按钮「接着上次」、清掉记录
+    progress: { done: "Done", resume: "Pick up where you left off: {title}", next: "Up next: {title}", reset: "Clear my progress", resetSure: "Click again to clear it", resetDone: "Progress cleared." },
     brand: "Saily for beginners",
     desc: "An unofficial guide to Saily: get a +1 US number of your own for app sign-ups and verification codes, install it even without eSIM, fix codes that don't arrive and keep the number, in plain words. Data for trips abroad too.",
     skip: "Skip to content",

@@ -139,9 +139,10 @@ const headings = [["h-pain", C.painH], ["h-vs", C.vsH], ["h-route", C.routeH], [
     <h1>{C.h1}</h1>
     <p class="home__lead">{C.lead[0]}<mark>{C.lead[1]}</mark>{C.lead[2]}</p>
     <div class="home__cta">
-      <a class="xxd-btn" data-variant="primary" href={L("/quick-number/")} hreflang={hl}>{C.cta[0]}<i data-xxd-icon="ArrowRight" data-size="16"></i></a>
+      <a class="xxd-btn" data-variant="primary" id="home-cta" href={L("/quick-number/")} data-href={L("/quick-number/")} data-label={C.cta[0]} hreflang={hl}><span>{C.cta[0]}</span><i data-xxd-icon="ArrowRight" data-size="16"></i></a>
       <a class="xxd-btn" data-variant="ghost" href={stepHref(STEPS[5], fl)} hreflang={hl}>{C.cta[1]}</a>
     </div>
+    <button class="progress-reset" id="progress-reset" type="button" hidden></button>
     <p class="home__note">{C.ctaNote}</p>
 
     <section aria-labelledby="h-pain">

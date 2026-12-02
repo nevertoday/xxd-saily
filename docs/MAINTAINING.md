@@ -46,6 +46,10 @@ node scripts/check-i18n.mjs
 - **Wiki** 和 **常见问题** 只改数据：`src/data/wiki.js`、`src/data/faq.js`。Wiki 条目可以带一张 `list` 表。`GLOSSARY` 的每个术语用 `wiki:` 指向一条 Wiki 条目；加了新条目，记得把对应术语指过去。
 - 每个 Wiki 条目在 X 上分享时用自己的大图（条目名 + 一句话），是生成的：加了条目，或者改了条目名、一句话、分组，跑 `npm run og`，把 `public/og/` 和 `tools/og-manifest.json` 一起提交。忘了跑，`npm run check` 会报出是哪几张。
 - **教程组件**（在 MDX 里 import）：`Callout`（`ok` / `warn` / `no` / `tip`）、`Term`（术语，`k` 对应 `GLOSSARY`）、`Checkpoint`（可打勾的检查点）、`Q`（「卡住了？」里的一条）、`Tabs`（按 iPhone / 安卓或路线切换）、`Copy`（带复制按钮的一段话）、`Cmd`（正文里一点就复制的命令）、`Reply`（示意 App 里的提示或收到的短信）、`Shot`（配图）、`Annot`（带红色箭头和编号的截图，坐标就是图片像素，见组件开头的注释）、`Fig`（图示）。
+- **读者的学习记录**（2026-12 加的，只存在读者自己的浏览器里，网站没有后端）。逻辑在 `public/progress.js`（和 pstack、Orca、Keyboard Maestro 教程站是同一套，文件里没有任何语言的字）。
+  - 只有一份数据：每个检查点勾了哪几条（`xxd-saily-check:<id>`）。「这一步做完了」是从它算出来的。完整教程每一步的检查点 `id` 固定是 `s<n>`，侧栏按这个名字找，不要改。没有检查点的页只记「上次看到哪」。
+  - 侧栏里做完的步骤，序号变成一个勾。读者亲手勾完最后一条，检查点下面出「下一步」的按钮。首页的大按钮来过以后变成「接着上次」或「接着做」；它下面有一行小字「清掉我的学习记录」，有记录才出现，点两次才清。
+  - 这 6 句界面文字：中文、英文在 `src/layouts/Site.astro` 的 `UI.zh.progress` / `UI.en.progress`；另外 8 种语言在 `src/i18n/<语言>.js` 的 `ui.progress`（英文底稿在 `base.js`），是 Claude 直接翻的、和 pstack 站同一组，没有走 Gemini，下次跑 Gemini 时过一遍。它们都挂在侧栏那个 `<nav>` 的 `data-*` 上，脚本从那里读。
 - **极速拿号**（`src/pages/quick-number.mdx` 和 `/en/` 那份，版式 `layouts/Quick.astro`）：不在 How-to 目录里，首页和第 5 步有入口。截图在 `public/img/quick-number/`，是 saily.com 网页上的流程（号码页 → 只获取号码 → 结账填推荐码）；网页改版了就重截，裁掉账号邮箱、抵用金余额这类个人信息。
 - **搜索**（⌘K）自动收录新手入门每一课、主线每一步、每篇 How-to、每个 Wiki 条目和每条常见问题，正文按小节做全文搜索。
 - **UI Kit 升级**：在 xxd-ui-kit 里 `pnpm xxd sync <本目录>`，不要手改 `public/xxd/`。改完界面跑 `pnpm xxd doctor <本目录>`。

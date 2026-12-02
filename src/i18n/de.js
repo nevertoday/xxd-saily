@@ -5,6 +5,7 @@
 // 首页文字和 views/Home.astro 的 EN 一样（完整教程按钮多写了「English」）。
 export default {
   ui: {
+    progress: { done: "Erledigt", resume: "Mach weiter, wo du aufgehört hast: {title}", next: "Als Nächstes: {title}", reset: "Meinen Fortschritt löschen", resetSure: "Zum Löschen noch einmal klicken", resetDone: "Fortschritt gelöscht." },
     brand: "Saily für Einsteiger",
     desc: "Eine inoffizielle Anleitung zu Saily in einfachen Worten: eine eigene US-Nummer mit +1 für App-Anmeldungen und Verifizierungscodes holen, auch ohne eSIM installieren, ausbleibende Codes beheben und die Nummer behalten. Dazu mobile Daten für Auslandsreisen.",
     skip: "Zum Inhalt springen",

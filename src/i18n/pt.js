@@ -3,6 +3,7 @@
 // 这些语言只有首页和新手入门三课；完整教程、How-to、Wiki、常见问题链到英文版，所以导航里写明「英文」。
 export default {
   ui: {
+    progress: { done: "Concluído", resume: "Continue de onde parou: {title}", next: "A seguir: {title}", reset: "Apagar meu progresso", resetSure: "Clique de novo para apagar", resetDone: "Progresso apagado." },
     brand: "Saily para iniciantes",
     desc: "Um guia não oficial da Saily: consiga seu próprio número +1 dos EUA para criar contas em apps e receber códigos de verificação, instale até sem eSIM, resolva quando o código não chega e mantenha o número, em palavras simples. Também cobre dados para viagens ao exterior.",
     skip: "Pular para o conteúdo",

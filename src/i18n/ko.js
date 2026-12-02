@@ -7,6 +7,7 @@
 // 手机系统的设置项和术语照 Saily 官方帮助中心韩文版（docs/sources/raw/official/ko/）。
 export default {
   ui: {
+    progress: { done: "완료", resume: "지난번에 이어서: {title}", next: "다음 차례: {title}", reset: "내 학습 기록 지우기", resetSure: "한 번 더 누르면 지워져요", resetDone: "기록을 지웠어요." },
     brand: "처음 쓰는 Saily",
     desc: "Saily 비공식 가이드예요. 앱 가입과 인증 코드에 쓸 나만의 미국 +1 전화번호 받기, eSIM 없는 휴대폰에 설치하기, 인증 코드가 안 올 때 해결법과 번호 유지 방법까지 쉬운 말로 설명해요. 해외여행 데이터도 함께 다뤄요.",
     skip: "본문으로 건너뛰기",

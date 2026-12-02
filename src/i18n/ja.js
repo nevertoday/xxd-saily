@@ -6,6 +6,7 @@
 // 按钮名和术语照 Saily 官方帮助中心日文版（docs/sources/raw/official/ja/）。
 export default {
   ui: {
+    progress: { done: "完了", resume: "前回の続き：{title}", next: "次はこちら：{title}", reset: "学習の記録を消す", resetSure: "もう一度押すと消えます", resetDone: "記録を消しました。" },
     brand: "はじめての Saily",
     desc: "Saily の非公式ガイドです。アプリの登録や認証コードの受信に使える自分専用のアメリカ +1 番号の取り方から、eSIM 非対応スマホでの入れ方、コードが届かないときの対処、番号を維持する方法まで、ふだんの言葉で説明します。海外旅行用のデータ通信も扱っています。",
     skip: "本文へスキップ",
