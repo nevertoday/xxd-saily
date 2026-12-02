@@ -5,7 +5,7 @@
 // 首页文字和 views/Home.astro 的 EN 一样（完整教程按钮多写了「English」）。
 export default {
   ui: {
-    progress: { done: "Terminé", resume: "Reprendre où vous en étiez : {title}", next: "À suivre : {title}", reset: "Effacer ma progression", resetSure: "Cliquez encore une fois pour effacer", resetDone: "Progression effacée." },
+    progress: { done: "Terminé", resume: "Reprendre où vous en étiez : {title}", next: "Étape suivante : {title}", reset: "Effacer ma progression", resetSure: "Cliquez encore une fois pour effacer", resetDone: "Progression effacée." },
     brand: "Saily pour débutants",
     desc: "Un guide non officiel de Saily, avec des mots simples : obtenir votre propre numéro américain en +1 pour les inscriptions et les codes de vérification, l'installer même sans eSIM, régler les codes qui n'arrivent pas et garder le numéro. Et aussi des données pour vos voyages à l'étranger.",
     skip: "Aller au contenu",
